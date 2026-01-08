@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Surfcheck",
+    "slug": "surfcheck",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#4C6EF5"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.surfcheck.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#4C6EF5"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.surfcheck.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "surfcheck-floripa"
+      }
+    }
+  }
+}
